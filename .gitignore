@@ -1,0 +1,12 @@
+# Môi trường Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Đầu ra sinh ra khi tiền xử lý và huấn luyện
+dataset/processed_news.csv
+models/*.pkl
+
+# Giữ các thư mục dùng chung trong Git; dữ liệu/mô hình sẽ do các thành viên thêm sau.
+!dataset/.gitkeep
+!models/.gitkeep
