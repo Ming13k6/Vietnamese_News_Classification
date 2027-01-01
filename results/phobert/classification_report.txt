@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+    Business       0.96      0.96      0.96       750
+   Education       0.99      0.98      0.99       750
+      Sports       0.99      1.00      1.00       750
+  Technology       0.96      0.97      0.96       750
+
+    accuracy                           0.98      3000
+   macro avg       0.98      0.98      0.98      3000
+weighted avg       0.98      0.98      0.98      3000

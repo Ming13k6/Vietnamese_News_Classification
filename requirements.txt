@@ -2,3 +2,10 @@ pandas
 scikit-learn
 underthesea
 joblib
+transformers>=4.40,<5
+tokenizers
+py_vncorenlp
+numpy
+matplotlib
+seaborn
+tqdm

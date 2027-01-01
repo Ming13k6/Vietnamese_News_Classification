@@ -1,5 +1,12 @@
 # Môi trường Python
 venv/
+work/
+pip-metadata-*/
+pip-unpack-*/
+tmp_*
+dataset/phobert/
+models/phobert/smoke/
+models/vncorenlp/
 __pycache__/
 *.py[cod]
 
